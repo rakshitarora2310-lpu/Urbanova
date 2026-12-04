@@ -1,0 +1,631 @@
+
+.recycling-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.recycling-add-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 17px;
+  border: none;
+  border-radius: 10px;
+  background: #234d3a;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.recycling-add-button:hover {
+  background: #183d2c;
+  transform: translateY(-1px);
+}
+
+.recycling-demo-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px 19px;
+  border: 1px solid #eadcc5;
+  border-radius: 12px;
+  background: #fbf7ef;
+  color: #8a683a;
+}
+
+.recycling-demo-notice > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.recycling-demo-notice strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #70552f;
+  font-size: 13px;
+}
+
+.recycling-demo-notice p {
+  margin: 0;
+  color: #89775d;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.recycling-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.recycling-stat-card {
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid #e9ece5;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 3px 14px rgba(34, 55, 40, 0.025);
+}
+
+.recycling-stat-icon {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  margin-bottom: 17px;
+}
+
+.recycling-stat-icon.green {
+  background: #eaf3ec;
+  color: #42815b;
+}
+
+.recycling-stat-icon.blue {
+  background: #edf0f7;
+  color: #637b9b;
+}
+
+.recycling-stat-icon.orange {
+  background: #fbf2e5;
+  color: #b4823d;
+}
+
+.recycling-stat-icon.purple {
+  background: #f1edf7;
+  color: #8569a8;
+}
+
+.recycling-stat-card > span {
+  display: block;
+  color: #778078;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.recycling-stat-card > strong {
+  display: block;
+  margin: 8px 0 5px;
+  color: #263c30;
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.recycling-stat-card > small {
+  color: #929a92;
+  font-size: 11px;
+}
+
+.recycling-performance-panel,
+.recycling-records-panel {
+  min-width: 0;
+  padding: 23px;
+  border: 1px solid #e8ece5;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 3px 14px rgba(34, 55, 40, 0.025);
+}
+
+.recycling-panel-heading,
+.recycling-records-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.recycling-panel-heading h2,
+.recycling-records-heading h2 {
+  margin: 7px 0 5px;
+  color: #293e32;
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.recycling-panel-heading p,
+.recycling-records-heading p {
+  margin: 0;
+  color: #89928a;
+  font-size: 12px;
+}
+
+.recycling-rate-circle {
+  width: 83px;
+  height: 83px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 6px solid #eaf2eb;
+  border-radius: 50%;
+  background: #f8fbf7;
+}
+
+.recycling-rate-circle strong {
+  color: #315d3f;
+  font-size: 18px;
+}
+
+.recycling-rate-circle span {
+  margin-top: 2px;
+  color: #89968b;
+  font-size: 9px;
+}
+
+.recycling-progress-track {
+  width: 100%;
+  height: 13px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #edf1ec;
+}
+
+.recycling-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #5d9468, #2f6843);
+  transition: width 0.4s ease;
+}
+
+.recycling-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 13px;
+  color: #78847a;
+  font-size: 11px;
+}
+
+.recycling-progress-labels span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.recycling-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.recovered-dot {
+  background: #4d8559;
+}
+
+.remaining-dot {
+  background: #d9b978;
+}
+
+.recycling-status-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.recycling-status-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px;
+  border: 1px solid #e8ece5;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.recycling-status-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: #eaf3ec;
+  color: #4d825d;
+}
+
+.recycling-status-icon.pending-icon {
+  background: #fbf2e5;
+  color: #a77b38;
+}
+
+.recycling-status-card span {
+  display: block;
+  margin-bottom: 5px;
+  color: #7d897f;
+  font-size: 11px;
+}
+
+.recycling-status-card strong {
+  color: #34493a;
+  font-size: 23px;
+}
+
+.recycling-record-count {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #f0f4ef;
+  color: #527b60;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.recycling-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 19px;
+}
+
+.recycling-search {
+  flex: 1;
+  max-width: 390px;
+  min-width: 180px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid #e5eae3;
+  border-radius: 9px;
+  background: #fcfdfb;
+  color: #8b968c;
+}
+
+.recycling-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #35463a;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.recycling-search input::placeholder {
+  color: #a1aaa1;
+}
+
+.recycling-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  padding: 4px;
+  border: 1px solid #e8ece5;
+  border-radius: 9px;
+}
+
+.recycling-filters button {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #78837a;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.recycling-filters button.active {
+  background: #234d3a;
+  color: #fff;
+}
+
+.recycling-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.recycling-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.recycling-table thead {
+  background: #f7f9f6;
+}
+
+.recycling-table th {
+  padding: 13px 11px;
+  color: #7e897f;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.recycling-table td {
+  padding: 15px 11px;
+  border-bottom: 1px solid #edf0eb;
+  color: #59675c;
+  font-size: 11px;
+}
+
+.recycling-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.recycling-area-cell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #647568;
+}
+
+.recycling-area-cell svg {
+  flex-shrink: 0;
+  color: #8a9c8b;
+}
+
+.recycling-material {
+  color: #34493a;
+  font-size: 11px;
+}
+
+.recycling-table-rate {
+  color: #4d825d;
+  font-weight: 650;
+}
+
+.recycling-status-badge {
+  display: inline-flex;
+  padding: 6px 9px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.recycling-status-badge.collected {
+  background: #edf0f7;
+  color: #637b9b;
+}
+
+.recycling-status-badge.processing {
+  background: #fbf2e5;
+  color: #a77b38;
+}
+
+.recycling-status-badge.processed {
+  background: #eaf3ec;
+  color: #4d825d;
+}
+
+.recycling-date {
+  color: #7d897f !important;
+}
+
+.recycling-process-button {
+  padding: 7px 11px;
+  border: 1px solid #dce8dd;
+  border-radius: 7px;
+  background: #f4f8f3;
+  color: #527b60;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.recycling-process-button:hover {
+  background: #e8f1e8;
+}
+
+.recycling-completed {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #4d825d;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.recycling-empty {
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #929a92;
+  font-size: 12px;
+}
+
+.recycling-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 34, 26, 0.48);
+  backdrop-filter: blur(3px);
+}
+
+.recycling-modal {
+  width: 100%;
+  max-width: 510px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  border: 1px solid #e8ece5;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.15);
+}
+
+.recycling-modal-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.recycling-modal-heading h2 {
+  margin: 7px 0 0;
+  color: #293e32;
+  font-size: 20px;
+}
+
+.recycling-close-button {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e7ebe5;
+  border-radius: 8px;
+  background: #fff;
+  color: #718075;
+  cursor: pointer;
+}
+
+.recycling-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.recycling-modal form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #56685a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.recycling-modal form input,
+.recycling-modal form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #e2e9e1;
+  border-radius: 8px;
+  outline: none;
+  background: #fcfdfb;
+  color: #34483a;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.recycling-modal form input:focus,
+.recycling-modal form select:focus {
+  border-color: #719579;
+  box-shadow: 0 0 0 3px rgba(82, 123, 96, 0.09);
+}
+
+.recycling-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.recycling-cancel-button {
+  padding: 11px 16px;
+  border: 1px solid #e4e9e3;
+  border-radius: 9px;
+  background: #fff;
+  color: #6d7a6f;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  .recycling-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .recycling-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .recycling-search {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 650px) {
+  .recycling-stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .recycling-stat-card {
+    padding: 15px;
+  }
+
+  .recycling-stat-card > strong {
+    font-size: 24px;
+  }
+
+  .recycling-panel-heading,
+  .recycling-records-heading {
+    align-items: flex-start;
+  }
+
+  .recycling-performance-panel,
+  .recycling-records-panel {
+    padding: 15px;
+  }
+
+  .recycling-progress-labels {
+    flex-direction: column;
+  }
+
+  .recycling-filters {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .recycling-filters button {
+    flex: 1;
+  }
+
+  .recycling-modal {
+    padding: 19px;
+  }
+
+  .welcome-section {
+    flex-wrap: wrap;
+  }
+}

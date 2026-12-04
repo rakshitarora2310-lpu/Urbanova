@@ -1,0 +1,8 @@
+1796317924430:exit
+1796317999631:show scalaVersion
+1796318032546:eval System.getProperty("java.version")
+1796318129049:update
+1796318731459:compile
+1796318817412:run
+1796322121786:npm install maplibre-gl
+1796322149155:exit

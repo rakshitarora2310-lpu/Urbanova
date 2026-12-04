@@ -1,0 +1,1055 @@
+
+.urbanova-page {
+  --urbanova-bg: #f4f7fb;
+  --urbanova-card: #ffffff;
+  --urbanova-text: #172337;
+  --urbanova-muted: #718096;
+  --urbanova-border: #e7ecf2;
+  --urbanova-blue: #3177d8;
+  --urbanova-green: #16a36a;
+  width: 100%;
+  min-height: 100%;
+  padding: 26px;
+  background: var(--urbanova-bg);
+  color: var(--urbanova-text);
+  font-family: inherit;
+}
+
+.urbanova-page * {
+  box-sizing: border-box;
+}
+
+.urbanova-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+
+.urbanova-brand-line {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #718096;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  margin-bottom: 12px;
+}
+
+.urbanova-brand-mark {
+  width: 29px;
+  height: 29px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: linear-gradient(135deg, #3177d8, #5a9af0);
+}
+
+.urbanova-page-header h1 {
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 750;
+  letter-spacing: -1.1px;
+  margin: 0;
+  color: #172337;
+}
+
+.urbanova-page-header p {
+  margin: 8px 0 0;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 620px;
+}
+
+.urbanova-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.urbanova-system-status,
+.urbanova-demo-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #dce8f3;
+  background: #f0f6fd;
+  color: #3975b8;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.urbanova-system-status > span {
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+  background: #e5a13b;
+}
+
+.urbanova-reset-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border: 1px solid var(--urbanova-border);
+  background: white;
+  border-radius: 8px;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.urbanova-reset-button:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.urbanova-demo-notice {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  padding: 13px 15px;
+  border: 1px solid #f2dfb8;
+  border-radius: 10px;
+  background: #fffaf0;
+  color: #9a6817;
+  margin-bottom: 20px;
+}
+
+.urbanova-demo-notice > svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.urbanova-demo-notice div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.urbanova-demo-notice strong {
+  font-size: 12px;
+}
+
+.urbanova-demo-notice span {
+  color: #987a4b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.urbanova-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 20px;
+}
+
+.urbanova-stat-card {
+  min-width: 0;
+  padding: 16px;
+  background: var(--urbanova-card);
+  border: 1px solid var(--urbanova-border);
+  border-radius: 12px;
+  box-shadow: 0 2px 7px rgba(28, 45, 70, 0.025);
+}
+
+.urbanova-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 13px;
+}
+
+.urbanova-stat-icon {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+}
+
+.urbanova-stat-icon.blue {
+  color: #3177d8;
+  background: #eaf2ff;
+}
+
+.urbanova-stat-icon.purple {
+  color: #8661c8;
+  background: #f1edfb;
+}
+
+.urbanova-stat-icon.orange {
+  color: #d58b28;
+  background: #fff4e4;
+}
+
+.urbanova-stat-icon.green,
+.urbanova-stat-icon.teal {
+  color: #159b69;
+  background: #e7f7ef;
+}
+
+.urbanova-stat-trend {
+  display: inline-flex;
+  align-items: center;
+  color: #159b69;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.urbanova-stat-value {
+  font-size: 25px;
+  font-weight: 780;
+  letter-spacing: -0.7px;
+  color: #172337;
+}
+
+.urbanova-stat-label {
+  font-size: 11px;
+  color: #526176;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.urbanova-stat-detail {
+  color: #97a2b1;
+  font-size: 10px;
+  margin-top: 7px;
+}
+
+.urbanova-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(300px, 0.85fr);
+  gap: 16px;
+  align-items: stretch;
+  margin-bottom: 17px;
+}
+
+.urbanova-map-panel,
+.urbanova-operations-panel,
+.urbanova-content-panel {
+  min-width: 0;
+  background: white;
+  border: 1px solid var(--urbanova-border);
+  border-radius: 12px;
+  box-shadow: 0 2px 7px rgba(28, 45, 70, 0.025);
+}
+
+.urbanova-map-panel {
+  overflow: visible;
+}
+
+.urbanova-panel-header,
+.urbanova-operations-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 19px 20px 14px;
+}
+
+.urbanova-eyebrow {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 1.1px;
+  font-weight: 800;
+  color: #8a98aa;
+  margin-bottom: 6px;
+}
+
+.urbanova-panel-header h2,
+.urbanova-operations-heading h2,
+.urbanova-section-heading h2 {
+  font-size: 16px;
+  font-weight: 750;
+  color: #1c2b40;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+
+.urbanova-panel-header p {
+  color: #8a97a7;
+  font-size: 11px;
+  margin: 5px 0 0;
+}
+
+.urbanova-map-actions {
+  position: relative;
+}
+
+.urbanova-layer-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--urbanova-border);
+  border-radius: 8px;
+  background: white;
+  padding: 9px 11px;
+  color: #566579;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.urbanova-layer-button.active,
+.urbanova-layer-button:hover {
+  color: #3177d8;
+  border-color: #c6daf5;
+  background: #f5f9ff;
+}
+
+.urbanova-layer-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 30;
+  width: 220px;
+  padding: 13px;
+  border: 1px solid var(--urbanova-border);
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 12px 30px rgba(24, 39, 60, 0.15);
+}
+
+.urbanova-layer-menu strong {
+  display: block;
+  font-size: 11px;
+  margin-bottom: 11px;
+}
+
+.urbanova-layer-menu label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 0;
+  color: #536276;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.urbanova-layer-menu input {
+  accent-color: #3177d8;
+}
+
+.urbanova-map-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  padding: 0 20px 13px;
+  color: #718096;
+  font-size: 10px;
+}
+
+.urbanova-map-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.urbanova-map-legend i {
+  width: 8px;
+  height: 8px;
+  display: inline-block;
+  border-radius: 50%;
+}
+
+.legend-blue {
+  background: #3177d8;
+}
+
+.legend-vehicle {
+  background: #3985e8;
+}
+
+.legend-worker {
+  background: #16a36a;
+}
+
+.legend-purple {
+  background: #8b65d5;
+}
+
+.legend-red {
+  background: #e44e55;
+}
+
+.urbanova-map-container {
+  position: relative;
+  width: 100%;
+  height: 530px;
+  overflow: hidden;
+  background: #e9eef3;
+}
+
+.urbanova-map-watermark,
+.urbanova-map-demo-label {
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  top: 13px;
+  left: 13px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 10px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 2px 8px rgba(25, 40, 60, 0.12);
+  color: #526176;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.watermark-dot,
+.footer-brand-dot {
+  width: 7px;
+  height: 7px;
+  background: #3177d8;
+  border-radius: 50%;
+}
+
+.urbanova-map-demo-label {
+  top: auto;
+  left: auto;
+  bottom: 13px;
+  right: 13px;
+  color: #a16b1a;
+  background: rgba(255, 250, 240, 0.96);
+}
+
+.urbanova-map-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 17px;
+  border-top: 1px solid #edf0f4;
+  color: #8793a3;
+  font-size: 10px;
+}
+
+.urbanova-map-footer div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+  font-weight: 650;
+}
+
+.urbanova-operations-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  overflow: hidden;
+}
+
+.urbanova-operations-heading {
+  padding-bottom: 15px;
+}
+
+.urbanova-demo-pill {
+  font-size: 8px;
+  padding: 6px 8px;
+}
+
+.urbanova-tab-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  padding: 0 14px 12px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.urbanova-tab-bar button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 5px;
+  border: 0;
+  border-radius: 7px;
+  color: #8190a2;
+  background: #f7f9fc;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.urbanova-tab-bar button.active {
+  color: #3177d8;
+  background: #eaf2ff;
+}
+
+.urbanova-search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 13px 14px 5px;
+  padding: 9px 10px;
+  border: 1px solid #e8edf3;
+  border-radius: 8px;
+  color: #94a0af;
+}
+
+.urbanova-search-box input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #334155;
+  font: inherit;
+  font-size: 11px;
+}
+
+.urbanova-search-box button {
+  border: 0;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  color: #8190a2;
+  background: transparent;
+  cursor: pointer;
+}
+
+.urbanova-resource-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 9px 13px 15px;
+  max-height: 470px;
+  overflow-y: auto;
+}
+
+.urbanova-resource-card {
+  border: 1px solid #edf0f4;
+  border-radius: 9px;
+  padding: 11px;
+  background: #fff;
+}
+
+.resource-card-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.resource-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+}
+
+.vehicle-icon {
+  color: #3177d8;
+  background: #eaf2ff;
+}
+
+.worker-icon {
+  color: #8b65d5;
+  background: #f2edfc;
+}
+
+.task-icon {
+  color: #159b69;
+  background: #e8f7ef;
+}
+
+.resource-main {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  flex: 1;
+}
+
+.resource-main strong {
+  color: #26364b;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.resource-main span {
+  color: #8b98a8;
+  font-size: 9px;
+}
+
+.urbanova-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--status-color);
+}
+
+.resource-card-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+  color: #768497;
+  font-size: 9px;
+}
+
+.resource-card-detail span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.urbanova-resource-card p {
+  margin: 9px 0 0;
+  color: #617187;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.resource-progress {
+  margin-top: 11px;
+}
+
+.resource-progress > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  color: #8b98a8;
+  font-size: 9px;
+  margin-bottom: 6px;
+}
+
+.resource-progress strong {
+  color: #526176;
+}
+
+.progress-track {
+  height: 5px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #edf1f5;
+}
+
+.progress-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #3985e8;
+}
+
+.urbanova-empty-state {
+  text-align: center;
+  padding: 30px 12px;
+  color: #8b98a8;
+  font-size: 11px;
+}
+
+.urbanova-lower-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(300px, 0.85fr);
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.urbanova-content-panel {
+  padding: 19px;
+}
+
+.urbanova-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.urbanova-count-label {
+  padding: 6px 9px;
+  background: #f1f5fa;
+  border-radius: 7px;
+  color: #6b7b8e;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.urbanova-area-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  max-height: 390px;
+  overflow-y: auto;
+  padding-right: 3px;
+}
+
+.urbanova-area-card {
+  text-align: left;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #edf0f4;
+  border-radius: 9px;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.18s, background 0.18s;
+}
+
+.urbanova-area-card:hover,
+.urbanova-area-card.selected {
+  border-color: #9bbde9;
+  background: #f7faff;
+}
+
+.area-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  color: #526176;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.area-card-heading span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.area-card-heading svg {
+  flex-shrink: 0;
+  color: #8aa9cf;
+}
+
+.urbanova-area-card > strong {
+  display: block;
+  color: #26364b;
+  font-size: 18px;
+  margin-top: 11px;
+}
+
+.urbanova-area-card > small {
+  display: block;
+  color: #97a2b1;
+  font-size: 9px;
+  margin-top: 2px;
+}
+
+.area-card-bar {
+  height: 4px;
+  margin-top: 12px;
+  border-radius: 10px;
+  background: #edf1f5;
+  overflow: hidden;
+}
+
+.area-card-bar span {
+  display: block;
+  height: 100%;
+  background: #3985e8;
+  border-radius: inherit;
+}
+
+.urbanova-infrastructure-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.urbanova-infrastructure-list > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.urbanova-infrastructure-list > div:last-child {
+  border-bottom: 0;
+}
+
+.infrastructure-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+.infrastructure-icon.collection {
+  color: #3177d8;
+  background: #eaf2ff;
+}
+
+.infrastructure-icon.recycling {
+  color: #159b69;
+  background: #e8f7ef;
+}
+
+.infrastructure-icon.dumping {
+  color: #d58b28;
+  background: #fff4e4;
+}
+
+.infrastructure-icon.facility {
+  color: #8661c8;
+  background: #f1edfb;
+}
+
+.urbanova-infrastructure-list > div > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.urbanova-infrastructure-list strong {
+  color: #405168;
+  font-size: 11px;
+}
+
+.urbanova-infrastructure-list small {
+  color: #96a1af;
+  font-size: 9px;
+}
+
+.urbanova-infrastructure-list b {
+  color: #34465d;
+  font-size: 16px;
+}
+
+.urbanova-infrastructure-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 10px;
+  margin-top: 11px;
+  border-radius: 8px;
+  background: #fff9ed;
+  color: #9a783d;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.urbanova-infrastructure-note svg {
+  flex-shrink: 0;
+}
+
+.urbanova-page-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 2px 2px;
+  color: #94a0af;
+  font-size: 9px;
+}
+
+.urbanova-page-footer > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+/* Map markers */
+
+.urbanova-marker {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: var(--marker-color);
+  box-shadow: 0 2px 7px rgba(20, 35, 55, 0.35);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.urbanova-marker-vehicle {
+  width: 29px;
+  height: 29px;
+  border-radius: 9px;
+  transform: rotate(-5deg);
+}
+
+.urbanova-marker-worker {
+  width: 19px;
+  height: 19px;
+  font-size: 8px;
+}
+
+.urbanova-marker-area {
+  width: 13px;
+  height: 13px;
+  border: 2px solid white;
+  box-shadow: 0 1px 5px rgba(20, 35, 55, 0.35);
+}
+
+.urbanova-marker-report {
+  width: 23px;
+  height: 23px;
+}
+
+.urbanova-marker-infrastructure {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+}
+
+.marker-symbol {
+  line-height: 1;
+}
+
+.urbanova-map-popup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 130px;
+  color: #334155;
+  font-family: inherit;
+}
+
+.urbanova-map-popup strong {
+  font-size: 12px;
+}
+
+.urbanova-map-popup span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.urbanova-map-popup small {
+  color: #94a3b8;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.maplibregl-popup-content {
+  padding: 12px 14px;
+  border-radius: 9px;
+}
+
+.maplibregl-ctrl-group {
+  overflow: hidden;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(25, 40, 60, 0.12) !important;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1250px) {
+  .urbanova-stats-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .urbanova-main-grid {
+    grid-template-columns: minmax(0, 1.4fr) minmax(290px, 0.9fr);
+  }
+}
+
+@media (max-width: 950px) {
+  .urbanova-main-grid,
+  .urbanova-lower-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .urbanova-resource-list {
+    max-height: 500px;
+  }
+
+  .urbanova-area-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .urbanova-page {
+    padding: 14px;
+  }
+
+  .urbanova-page-header {
+    flex-direction: column;
+  }
+
+  .urbanova-header-actions {
+    width: 100%;
+  }
+
+  .urbanova-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .urbanova-stat-card {
+    padding: 12px;
+  }
+
+  .urbanova-stat-value {
+    font-size: 21px;
+  }
+
+  .urbanova-panel-header,
+  .urbanova-operations-heading {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .urbanova-map-container {
+    height: 430px;
+  }
+
+  .urbanova-map-legend {
+    padding-left: 13px;
+    padding-right: 13px;
+    gap: 9px;
+  }
+
+  .urbanova-map-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .urbanova-area-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .urbanova-content-panel {
+    padding: 14px;
+  }
+
+  .urbanova-page-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 390px) {
+  .urbanova-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .urbanova-area-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .urbanova-tab-bar button {
+    font-size: 9px;
+    gap: 4px;
+  }
+}
